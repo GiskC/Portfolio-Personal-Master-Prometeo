@@ -1,0 +1,440 @@
+:root {
+    --fuente: 'Manrope', sans-serif;
+
+    --principal: rgb(3, 79, 135);
+    --principal-claro: rgb(0, 184, 214);
+
+    --caja: #F9FAFB;
+    --texto: #1F2937;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(0,184,214,0.12) 0%,
+            rgba(0,184,214,0.05) 35%,
+            transparent 70%
+        ),
+        linear-gradient(
+            135deg,
+            #DCEAF3 0%,
+            #D2E3ED 50%,
+            #C5D7E3 100%
+        );
+
+    font-family: var(--fuente);
+    font-size: 18px;
+    color: var(--texto);
+}
+
+/* TITULOS */
+
+section h2 {
+    font-size: 3rem;
+    color: #0B2E5B;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+h3 {
+    color: #0B2E5B;
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* HEADER */
+
+.banner {
+    background-image:
+        linear-gradient(
+            rgba(3,79,135,0.85),
+            rgba(3,79,135,0.55)
+        ),
+        url("./Assets/Imagenes/Imagen\ hero.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+header {
+    background: transparent;
+    color: #FFFFFF;
+    padding: 2em 0;
+}
+
+.header-content {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-image img {
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 4px solid white;
+}
+
+.header-text h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.header-text p {
+    color: rgba(255,255,255,0.9);
+    font-size: 1.2rem;
+}
+
+/* NAVEGACION */
+
+nav {
+    margin-top: 30px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #C6DEDC;
+}
+
+/* HERO */
+
+.hero {
+    background: transparent;
+
+    text-align: center;
+
+    padding: 140px 60px;
+
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    line-height: 1.1;
+    color: #102A4D;
+
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    font-size: 1.5rem;
+}
+
+/* SECCIONES */
+
+section:not(.hero) {
+    width: 95%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: 80px 0;
+}
+
+/* SOBRE MI */
+
+#sobre-mi {
+    max-width: 1200px;
+}
+
+#sobre-mi p {
+    max-width: 1000px;
+
+    margin: 0 auto 25px;
+
+    line-height: 1.9;
+}
+
+/* HABILIDADES */
+
+.contenedor {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 25px;
+}
+
+.caja {
+    background: var(--caja);
+
+    padding: 2rem;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.08);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.caja:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.12);
+}
+
+.caja h4 {
+    color: #2E7D6F;
+    margin-bottom: 15px;
+}
+
+.caja ul {
+    list-style: none;
+}
+
+.caja li {
+    margin-bottom: 10px;
+}
+
+.caja li::before {
+    content: "▸";
+    color: var(--principal-claro);
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* PROYECTOS */
+
+.proyectos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+}
+
+article {
+    background: var(--caja);
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.08);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+article:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.12);
+}
+
+article img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+}
+
+article h3,
+article p {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+article p {
+    padding-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* CONTACTO */
+
+.formulario {
+    max-width: 700px;
+    margin: 0 auto;
+
+    background: rgba(255,255,255,0.45);
+
+    backdrop-filter: blur(8px);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+
+    font-family: inherit;
+}
+
+button {
+    background: linear-gradient(
+        135deg,
+         rgba(3,79,135,0.85),
+            rgba(3,79,135,0.55)
+    );
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(3,79,135,0.25);
+}
+
+/* FOOTER */
+
+/* FOOTER */
+
+footer {
+    background-image:
+        linear-gradient(
+            rgba(3,79,135,0.85),
+            rgba(3,79,135,0.55)
+        ),
+        url("./Assets/Imagenes/Imagen\ hero.png");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+
+    padding: 2rem 0;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.footer-content {
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-links img {
+    width: 32px;
+    height: 32px;
+
+    transition: transform .3s ease;
+}
+
+.footer-links img:hover {
+    transform: translateY(-3px);
+}
+
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .header-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-image img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .hero {
+        padding: 100px 30px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    .contenedor,
+    .proyectos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
